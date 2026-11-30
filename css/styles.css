@@ -30,9 +30,13 @@ h1, h2, h3 {
   line-height: 1.2;
   margin-bottom: 0.5em;
 }
-
+h1{
+  font-size:3rem;
+}
 p {
+  color:var(--text);
   margin-bottom: 1em;
+  font-size:1rem
 }
 
 a {
@@ -51,7 +55,18 @@ footer {
   padding: 1rem 0;
   border-bottom: 1px solid var(--border);
 }
-
+header nav ul{
+  display:flex;
+  flex-direction:row;
+  list-style:none;
+  gap:20px;
+}
+header nav ul li {
+  color:var(--text);
+}
+header nav ul li a{
+  text-decoration: none;
+}
 footer {
   border-top: 1px solid var(--border);
   border-bottom: none;
