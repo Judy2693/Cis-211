@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet the Team | Aetherfield</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #FCE4EC;
+      color: #000000;
+      font-family: Georgia, serif;
+    }
+
+    .team {
+      min-height: 100vh;
+      padding: 65px 5%;
+      font-style: italic;
+    }
+
+    .team h1 {
+      margin: 0 0 40px;
+      font-size: 34px;
+    }
+
+    .team-header,
+    .team-member {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .team-header {
+      padding-bottom: 14px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .team-member {
+      min-height: 48px;
+      font-size: 14px;
+      border-bottom: 1.5px solid #FF1493;
+    }
+
+    .team-member .name {
+      font-weight: bold;
+    }
+
+    .team-member a {
+      color: #000000;
+      font-weight: bold;
+      text-align: right;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 800px) {
+      .team {
+        padding: 45px 5%;
+      }
+
+      .team h1 {
+        margin-bottom: 32px;
+        font-size: 29px;
+      }
+
+      .team-header,
+      .team-member {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 15px;
+      }
+
+      .team-header {
+        font-size: 12px;
+      }
+
+      .team-member {
+        min-height: 50px;
+        font-size: 13px;
+      }
+
+      .team-member a {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .team {
+        padding: 35px 20px;
+      }
+
+      .team h1 {
+        margin-bottom: 30px;
+        font-size: 27px;
+      }
+
+      .team-header {
+        display: none;
+      }
+
+      .team-member {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        min-height: 0;
+        padding: 17px 0;
+        font-size: 13px;
+      }
+
+      .team-member a {
+        display: inline;
+        margin-top: 4px;
+        text-align: left;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="team">
+    <h1>Meet the team</h1>
+
+    <div class="team-header" aria-hidden="true">
+      <span>Name</span>
+      <span>Position</span>
+      <span>Find us</span>
+    </div>
+
+    <div class="team-member">
+      <span class="name">Max Riley</span>
+      <span>Founder</span>
+      <a href="#">LinkedIn ↗</a>
+    </div>
+
+    <div class="team-member">
+      <span class="name">Alex Chen</span>
+      <span>Research Director</span>
+      <a href="#">LinkedIn ↗</a>
+    </div>
+
+    <div class="team-member">
+      <span class="name">Sam Anderson</span>
+      <span>Creative Director</span>
+      <a href="#">LinkedIn ↗</a>
+    </div>
+
+    <div class="team-member">
+      <span class="name">Jo Lee</span>
+      <span>Strategist</span>
+      <a href="#">LinkedIn ↗</a>
+    </div>
+
+    <div class="team-member">
+      <span class="name">David Cameron</span>
+      <span>Art Director</span>
+      <a href="#">LinkedIn ↗</a>
+    </div>
+
+    <div class="team-member">
+      <span class="name">Emma West</span>
+      <span>Communications Director</span>
+      <a href="#">LinkedIn ↗</a>
+    </div>
+  </main>
+</body>
+</html>
